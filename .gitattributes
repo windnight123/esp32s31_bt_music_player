@@ -1,0 +1,17 @@
+# Normalize line endings to LF in the repository; do not mangle binary files.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.bin binary
+*.elf binary
+*.exe binary
+*.pdf binary
+*.zip binary
+*.ttf binary
+*.otf binary
+*.wav binary
+*.mp3 binary
+*.flac binary

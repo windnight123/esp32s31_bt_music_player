@@ -1,0 +1,37 @@
+# ESP-IDF / CMake build outputs
+build/
+build-*/
+sdkconfig.old
+sdkconfig.bak
+
+# Generated sdkconfig (keep sdkconfig.defaults as the source of truth)
+sdkconfig
+
+# ESP-IDF component manager downloads (re-resolved from main/idf_component.yml)
+managed_components/
+
+# Intermediate / scratch artifacts
+.artifacts/
+.spannercg/
+spannercg.json
+*.log
+*.bin
+*.elf
+*.map
+
+# Host-compiled test binaries
+tests/build_host/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~

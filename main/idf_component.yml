@@ -1,0 +1,9 @@
+dependencies:
+  espressif/cjson:
+    version: "1.7.19"
+  espressif/esp_audio_codec:
+    version: "2.6.2"
+  espressif/esp_tinyusb:
+    version: "3.0.1"
+  lvgl/lvgl:
+    version: "9.3.0"
